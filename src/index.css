@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap');
+
+@theme {
+  --font-headline: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-secondary-fixed: #e2dfff;
+  --color-on-secondary: #ffffff;
+  --color-inverse-on-surface: #f1f0f5;
+  --color-on-primary-fixed: #001a41;
+  --color-on-error-container: #93000a;
+  --color-background: #faf9fe;
+  --color-on-tertiary-fixed-variant: #00531c;
+  --color-surface-container-low: #f4f3f8;
+  --color-surface-container-lowest: #ffffff;
+  --color-tertiary: #006b27;
+  --color-tertiary-container: #008733;
+  --color-surface-container: #eeedf3;
+  --color-inverse-surface: #2f3034;
+  --color-surface-tint: #005bc1;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #fefcff;
+  --color-primary-container: #0070eb;
+  --color-primary-fixed-dim: #adc6ff;
+  --color-outline-variant: #c1c6d7;
+  --color-on-primary-fixed-variant: #004493;
+  --color-on-surface-variant: #414755;
+  --color-surface-container-highest: #e3e2e7;
+  --color-secondary-fixed-dim: #c2c1ff;
+  --color-on-surface: #1a1b1f;
+  --color-on-error: #ffffff;
+  --color-primary: #0058bc;
+  --color-outline: #717786;
+  --color-on-tertiary-fixed: #002107;
+  --color-tertiary-fixed-dim: #53e16f;
+  --color-error: #ba1a1a;
+  --color-on-secondary-fixed: #0c006a;
+  --color-surface-dim: #dad9df;
+  --color-surface-variant: #e3e2e7;
+  --color-surface-bright: #faf9fe;
+  --color-error-container: #ffdad6;
+  --color-on-secondary-container: #fffbff;
+  --color-on-background: #1a1b1f;
+  --color-secondary: #4c4aca;
+  --color-surface-container-high: #e9e7ed;
+  --color-on-tertiary-container: #f7fff2;
+  --color-primary-fixed: #d8e2ff;
+  --color-inverse-primary: #adc6ff;
+  --color-surface: #faf9fe;
+  --color-secondary-container: #6664e4;
+  --color-tertiary-fixed: #72fe88;
+  --color-on-tertiary: #ffffff;
+  --color-on-secondary-fixed-variant: #3631b4;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body min-h-screen;
+  }
+}
+
+.glass-effect {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
